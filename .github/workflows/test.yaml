@@ -41,6 +41,7 @@ jobs:
         run: |
           bun run build
           node test-package-exports.mjs
+          bun run docs
 
   test-bun:
     runs-on: ubuntu-latest
