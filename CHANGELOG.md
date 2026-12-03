@@ -1,3 +1,10 @@
+## [1.28.3](https://github.com/snomiao/sflow/compare/v1.28.2...v1.28.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* point Node stream alias to built entry ([2ee276a](https://github.com/snomiao/sflow/commit/2ee276a8e2f62f20dc8d524b3394e870fe6820a4))
+
 ## [1.28.2](https://github.com/snomiao/sflow/compare/v1.28.1...v1.28.2) (2026-03-26)
 
 
