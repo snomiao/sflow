@@ -37,6 +37,11 @@ jobs:
       - name: Run tests with Vitest
         run: npm run test
 
+      - name: Build package and verify export targets with Node
+        run: |
+          bun run build
+          node test-package-exports.mjs
+
   test-bun:
     runs-on: ubuntu-latest
 
