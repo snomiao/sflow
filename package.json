@@ -24,8 +24,8 @@
       "types": "./dist/index.d.ts"
     },
     "./fromNodeStream": {
-      "import": "./dist/lib/from-node-stream.js",
-      "types": "./dist/lib/from-node-stream.d.ts"
+      "import": "./dist/lib/from-node-stream/index.js",
+      "types": "./dist/lib/from-node-stream/index.d.ts"
     },
     "./lib/from-node-stream": {
       "import": "./dist/lib/from-node-stream/index.js",
